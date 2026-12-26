@@ -1,0 +1,5 @@
+# Release output (built by build_release.bat, includes exe and runtime DB)
+/CodexQuickConfig/
+
+# User config with real API keys
+/config.toml
