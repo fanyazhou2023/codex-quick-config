@@ -1,5 +1,5 @@
 name: codex_quick_config
-description: "A new Flutter project."
+description: "Codex 快速配置：管理 Codex config.toml、自定义模型预设与本地代理的 Windows 桌面工具。"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
