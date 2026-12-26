@@ -3,3 +3,6 @@
 
 # User config with real API keys
 /config.toml
+
+# Packaged release artifacts (published as GitHub Release assets, not in git)
+/dist/
