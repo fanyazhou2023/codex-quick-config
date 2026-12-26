@@ -29,7 +29,11 @@
 
 ## 构建与运行
 
+应用源码位于 `codex_quick_config/` 子目录，以下命令在该目录下执行：
+
 ```bash
+cd codex_quick_config
+
 # 开发运行
 flutter pub get
 flutter run -d windows
@@ -70,24 +74,26 @@ flutter build windows --release
 ## 项目结构
 
 ```
-lib/
-  main.dart                     应用入口、启动错误页
-  theme.dart                    主题与配色
-  models/                       数据模型（配置、自定义模型、token 用量、代理流量）
-  services/
-    codex_config_service.dart   读取/写入 config.toml、备份、切换模式
-    toml_editor.dart            外科手术式 TOML 编辑（只改目标字段）
-    codex_proxy_server.dart     本地 HTTP 代理：路由、SSE 转发、鉴权、用量解析
-    model_catalog_builder.dart  生成 custom_models_catalog.json
-    thread_binding_service.dart 检测/修复 state_5.sqlite 会话绑定与备份
-    codex_desktop_process.dart  异步检测/停止/启动 Codex Desktop
-    connection_tester.dart      模型连接测试
-    usage_service.dart          用量统计查询
-    database_service.dart       SQLite（sqflite_common_ffi）
-  state/app_state.dart          应用状态与业务编排
-  ui/                           主界面、各对话框（模型编辑、代理设置、报文日志、配置查看、帮助等）
-test/                           单元测试与状态流程测试
-windows/                        Windows runner（含系统托盘实现）
+codex_quick_config/             应用源码
+  lib/
+    main.dart                   应用入口、启动错误页
+    theme.dart                  主题与配色
+    models/                     数据模型（配置、自定义模型、token 用量、代理流量）
+    services/
+      codex_config_service.dart 读取/写入 config.toml、备份、切换模式
+      toml_editor.dart          外科手术式 TOML 编辑（只改目标字段）
+      codex_proxy_server.dart   本地 HTTP 代理：路由、SSE 转发、鉴权、用量解析
+      model_catalog_builder.dart 生成 custom_models_catalog.json
+      thread_binding_service.dart 检测/修复 state_5.sqlite 会话绑定与备份
+      codex_desktop_process.dart 异步检测/停止/启动 Codex Desktop
+      connection_tester.dart    模型连接测试
+      usage_service.dart        用量统计查询
+      database_service.dart     SQLite（sqflite_common_ffi）
+    state/app_state.dart        应用状态与业务编排
+    ui/                         主界面、各对话框（模型编辑、代理设置、报文日志、配置查看、帮助等）
+  test/                         单元测试与状态流程测试
+  windows/                      Windows runner（含系统托盘实现）
+build_release.bat               发布构建脚本（复制到 ASCII 临时路径构建并输出到 CodexQuickConfig/）
 ```
 
 ## 版本与许可
