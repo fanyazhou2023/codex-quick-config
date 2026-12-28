@@ -440,6 +440,7 @@ const List<_HelpSection> _sections = [
     _HelpBlock.bullet('点击窗口右上角 X 只是把窗口隐藏到系统托盘（任务栏右下角），程序不会退出，本地代理继续在后台运行，Codex 可以继续使用；'),
     _HelpBlock.bullet('单击托盘图标可重新打开主窗口；右键托盘图标选择「显示主窗口」或「退出（停止代理）」；'),
     _HelpBlock.bullet('只有托盘菜单里的「退出」才会真正关闭程序并停止本地代理。'),
+    _HelpBlock.bullet('同一时间只允许运行一个程序实例：如果已经在运行（包括隐藏在托盘），再次双击程序会直接唤出已有窗口，不会多开进程，避免多个实例用不同端口互相覆盖 config.toml。'),
   ]),
   _HelpSection(Icons.tune_rounded, '模型列表（自定义模型）', [
     _HelpBlock.paragraph(
